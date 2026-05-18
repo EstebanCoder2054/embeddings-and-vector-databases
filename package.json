@@ -1,0 +1,12 @@
+{
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file=.env index.js",
+    "start:bypass-tls": "NODE_TLS_REJECT_UNAUTHORIZED=0 node --env-file=.env index.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.1",
+    "openai": "^4.77.0",
+    "ws": "^8.20.1"
+  }
+}

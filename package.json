@@ -2,7 +2,11 @@
   "type": "module",
   "scripts": {
     "start": "node --env-file=.env index.js",
-    "start:bypass-tls": "NODE_TLS_REJECT_UNAUTHORIZED=0 node --env-file=.env index.js"
+    "start:bypass-tls": "NODE_TLS_REJECT_UNAUTHORIZED=0 node --env-file=.env index.js",
+    "similarity-search": "node --env-file=.env similaritySearch.js",
+    "similarity-search:bypass-tls": "NODE_TLS_REJECT_UNAUTHORIZED=0 node --env-file=.env similaritySearch.js",
+    "vector-conversational-responses": "node --env-file=.env vectorConversationalResponses.js",
+    "vector-conversational-responses:bypass-tls": "NODE_TLS_REJECT_UNAUTHORIZED=0 node --env-file=.env vectorConversationalResponses.js"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.49.1",
